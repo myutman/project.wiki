@@ -1,1 +1,1 @@
-Welcome to the project wiki!
+Проект “Компилятор языка Ять”.
