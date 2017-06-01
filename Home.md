@@ -29,7 +29,7 @@
 ### code.ypl code1.ypl
 Примеры кода на языке Ять.
 code.ypl:
-```python
+```c++
 def fact(a){
 	//print(a);
 	if (a){
