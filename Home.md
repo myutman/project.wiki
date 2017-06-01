@@ -29,27 +29,20 @@
 ### code.ypl code1.ypl
 Примеры кода на языке Ять.
 code.ypl:
-
-`def fact(a){
-
+`
+def fact(a){
 	//print(a);
-
 	if (a){
-
 		fact(a-1)*(a);
-
 	} else {
-
 		1;
-
 	};
-
 };
 
 read a;
 
-print fact(a);`
-
+print fact(a);
+`
 ## Сборка и эксплуатация проекта
 ### Сборка
 1. Перейдите в корневую директорию проекта
