@@ -82,11 +82,26 @@ def foo(a){
 print foo(12);
 ```
 
+code2.ypl (выводит gcd считанных из стандартного ввода чисел):
+```c++
+def gcd(a, b){
+	if (b == 0){
+		a;
+	} else {
+		gcd(b, a % b);
+	};
+};
+
+read a;
+read b;
+print gcd(a, b);
+```
+
 Собираем и запускаем:
 ```bash
-$ ./yc code1.ypl
-$ ./a.out
-233
+$ ./yc code2.ypl
+$ ./a.out <<< "1998 1971"
+27
 ```
 
 ## Тестирование
